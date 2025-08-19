@@ -1,0 +1,37 @@
+:root {
+  --bg: #f7f9fb;
+  --fg: #0b1b2b;
+  --muted: #6c757d;
+  --brand: #0d6efd; /* default bootstrap primary */
+  --card-bg: #ffffff;
+  --card-border: #e9ecef;
+}
+
+body { background-color: var(--bg); color: var(--fg); }
+.card { border-radius: 12px; border-color: var(--card-border); background: var(--card-bg); }
+.btn-primary { background-color: var(--brand); border-color: var(--brand); }
+.link-primary { color: var(--brand); }
+
+/* Customer theme: elegant blue */
+.theme-customer { --bg: #f4f7ff; --fg: #0b1b2b; --brand: #0d6efd; --card-bg: #ffffff; }
+
+/* Provider theme: slightly dark green */
+.theme-provider { --bg: #0f1f17; --fg: #e6f2ea; --brand: #198754; --card-bg: #14261d; --card-border: #1c3a2c; }
+.theme-provider .card, .theme-provider .navbar, .theme-provider .form-control, .theme-provider .table { color: var(--fg); }
+.theme-provider .navbar { background: #10231a !important; border-bottom: 1px solid var(--card-border); }
+.theme-provider .form-control, .theme-provider .form-select { background: #0e1e17; border-color: #214735; color: var(--fg); }
+
+/* Admin theme: black */
+.theme-admin { --bg: #0b0c0e; --fg: #f1f3f5; --brand: #0dcaf0; --card-bg: #121417; --card-border: #1a1d21; }
+.theme-admin .card, .theme-admin .navbar, .theme-admin .form-control, .theme-admin .table { color: var(--fg); }
+.theme-admin .navbar { background: #0f1114 !important; border-bottom: 1px solid var(--card-border); }
+.theme-admin .form-control, .theme-admin .form-select { background: #0e1012; border-color: #242a31; color: var(--fg); }
+
+.navbar-brand, .nav-link { color: var(--fg) !important; }
+.text-muted { color: var(--muted) !important; }
+.themed-header { color: var(--brand); }
+.themed-card-title { color: var(--brand); font-weight: 600; }
+.themed-section { padding: 1rem; border-left: 4px solid var(--brand); }
+
+
+
